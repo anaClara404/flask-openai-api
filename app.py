@@ -1,12 +1,11 @@
 from flask import Flask
 from openai_routes import openai_bp
 from utils import make_error_response
-from config import load_config
+import config
 
 
 def create_app():
     app = Flask(__name__)
-    load_config(app)
 
     # registrar blueprint
     app.register_blueprint(openai_bp)
