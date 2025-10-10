@@ -1,9 +1,16 @@
-# Projeto 2 — Backend Flask Integrado com a OpenAI API
+# Web Application com Streamlit + Backend Flask Integrado com API da OpenAI
 
 ## Descrição
-Esta é a segunda etapa do projeto, que expande o backend Flask criado anteriormente com integração à **OpenAI API**, permitindo que o sistema processe mensagens recebidas via POST e retorne respostas geradas por IA.
+Este projeto integra um backend em Flask e uma interface web interativa em Streamlit, criando um sistema inteligente de chat com IA.
+Ele se conecta à API oficial da OpenAI, processa mensagens de forma conversacional e mantém contexto entre as interações.
 
-O backend é capaz de gerenciar conversas, otimizar custos de API, registrar logs detalhados de requisições e lidar com timeouts em chamadas longas.
+O projeto foi dividido em três etapas:
+
+1. API RESTful em Flask (backend base)
+
+2. Integração com a OpenAI API (geração de respostas inteligentes)
+
+3. Interface em Streamlit (chat interativo, visual e reativo)
 
 ---
 
