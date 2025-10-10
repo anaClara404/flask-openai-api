@@ -20,6 +20,7 @@ O projeto foi dividido em três etapas:
 - OpenAI API
 - python-dotenv
 - pytest
+- Streamlit
 
 ---
 
@@ -54,7 +55,7 @@ python app.py   # inicia o server
 
 ---
 
-## Testes
+## Testes do backend (servidor local)
 #### Abra outro terminal para fazer os testes!
 
 
@@ -81,4 +82,29 @@ curl -s -X POST http://127.0.0.1:5000/conversation/user1/clear
 
 # apaga todas as mensagens armazenadas no contexto da conversa indicada
 ```
+
+## Testes da Web Application (Streamlit)
+Execute o app:
+```bash
+streamlit run app_streamlit.py
+```
+Ou acesse pelo link:
+https://flask-openai-api-wjfsvvzibh3a95tnkdw6ht.streamlit.app/
+
+### Funcionalidades da Interface:
+1. Envio de mensagens em tempo real
+2. Respostas instantâneas do modelo
+3. Controle da temperatura (criatividade)
+4. Botão para limpar histórico
+5. Exportação da conversa (JSON e TXT)
+6. Interface reativa e amigável
+
+## Como fazer o deploy?
+1. Suba seu projeto para o GitHub.
+2. Acesse streamlit.io/cloud e importe o repositório.
+3. Adicione as variáveis de ambiente no painel “settings → secrets (TOML)”:
+```bash
+OPENAI_API_KEY="sua-chave-oficial"
+```
+4. Fazer o deploy.
 
